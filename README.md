@@ -1,1 +1,0 @@
-# thaytan.study
